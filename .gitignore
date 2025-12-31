@@ -915,3 +915,9 @@ config/database.yml
 *.zip
 
 # ===== END =====
+#! Project overrides
+!lib/
+!lib/**/*.ts
+!package.json
+!tsconfig.json
+!.eslintrc.json
